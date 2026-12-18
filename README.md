@@ -22,7 +22,6 @@ Selected open source projects:
 **Audio**
 
 - [sonic-ui](https://github.com/xsynaptic/sonic-ui): a growing collection of web components useful for building audio applications on the web
-- [plazmoid](https://github.com/xsynaptic/plazmoid): an audio player for music sites built on sonic-ui, with a queue, waveforms, and listening stats
 - [flacscan](https://github.com/xsynaptic/flacscan): a simple macOS CLI designed to monitor large FLAC collections for bitrot
 
 **Tools and skills**
